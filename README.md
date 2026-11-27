@@ -1,3 +1,5 @@
+<p align="right"><strong>English</strong> | <a href="README.ja.md">日本語</a></p>
+
 # MemoryPath
 
 **Human-in-the-loop AI for safer, more personal dementia-care handoffs.**
